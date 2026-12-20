@@ -1,2 +1,0 @@
-# Unikum.akkurgan
-Unikum
